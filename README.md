@@ -1,10 +1,10 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A192F,35:0B3C5D,70:00B4D8,100:00F5FF&height=220&section=header&text=Sifat%20Hossen&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Web%20Developer%20%7C%20AI%20Developer%20%7C%20Aspiring%20FDE&descAlignY=58&descSize=20" width="100%" alt="Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A192F,35:0B3C5D,70:00B4D8,100:00F5FF&height=220&section=header&text=MD%20Sifat%20Hossen&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Web%20Developer%20%7C%20AI%20Developer%20%7C%20Aspiring%20FDE&descAlignY=58&descSize=20" width="100%" alt="Banner" />
 
 <div align="center"><img src="https://komarev.com/ghpvc/?username=sifathossen369&label=Profile%20views&color=00F5FF&style=flat" alt="Profile views" /></div>
 
 <div align="center">
 
-# Hi 👋, I'm Sifat Hossen
+# Hi 👋, I'm MD Sifat Hossen
 
 ### Web Developer & AI Developer from Bangladesh 🇧🇩
 
