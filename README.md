@@ -72,8 +72,8 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=sifathossen369&show_icons=true&hide_border=true&bg_color=0A192F&title_color=00D4FF&icon_color=64FFDA&text_color=CCD6F6&border_color=112240" alt="GitHub Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sifathossen369&layout=compact&hide_border=true&bg_color=0A192F&title_color=00D4FF&icon_color=64FFDA&text_color=CCD6F6&border_color=112240" alt="Top Languages" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sifathossen369&theme=tokyonight" alt="Profile Details" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sifathossen369&theme=tokyonight" alt="Most Commit Language" /> <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sifathossen369&theme=tokyonight" alt="Repos Per Language" />
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=sifathossen369&hide_border=true&background=0A192F&ring=00D4FF&fire=64FFDA&currStreakLabel=00D4FF&sideLabels=CCD6F6&dates=8892B0&border=112240" alt="GitHub Streak" />
 
