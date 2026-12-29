@@ -18,7 +18,8 @@
 
 - 🔭 I'm currently working on **Machine Learning & Deep Learning projects**
 - 🌱 I'm currently learning **Advanced ML, AI Agents & Forward Deployed Engineering**
-- 💡 I'm interested in **Data Science, Computer Vision & NLP**- 🤖 I build **AI Agents & AI Applications** with **LangGraph, LangChain, Langflow, CrewAI & RAG**
+- 💡 I'm interested in **Data Science, Computer Vision & NLP**
+- 🤖 I build **AI Agents & AI Applications** with **LangGraph, LangChain, Langflow, CrewAI & RAG**
 - 🎯 My goal is to become a **Forward Deployed Engineer (FDE)**
 - 👥 I'm the **Team Leader** of [**Team Zulfikar**](https://github.com/TeamZulfikar)
 - 📍 Based in **Dhaka, Bangladesh**
@@ -48,7 +49,6 @@
 | 🔗 [TeamZulfikar/CivicAudit-AI-Frontend](https://github.com/TeamZulfikar/CivicAudit-AI-Frontend) | CivicAudit web frontend | ![JavaScript](https://img.shields.io/badge/JavaScript-00D4FF?style=flat-square&logo=javascript&logoColor=white) |
 | 🔗 [TeamZulfikar/Dengue-prediction-client](https://github.com/TeamZulfikar/Dengue-prediction-client) | Dengue prediction web client (64 districts) | ![JavaScript](https://img.shields.io/badge/JavaScript-00D4FF?style=flat-square&logo=javascript&logoColor=white) |
 | 🔗 [TeamZulfikar/Dengue-prediction-server](https://github.com/TeamZulfikar/Dengue-prediction-server) | Dengue prediction API server | ![Python](https://img.shields.io/badge/Python-00D4FF?style=flat-square&logo=python&logoColor=white) |
-
 
 </div>
 
@@ -83,7 +83,11 @@
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white) ![AI Agents](https://img.shields.io/badge/AI%20Agents-00F5FF?style=for-the-badge&logo=openai&logoColor=black) ![LangChain](https://img.shields.io/badge/LangChain-00FFA3?style=for-the-badge&logo=langchain&logoColor=black) ![LangGraph](https://img.shields.io/badge/LangGraph-00D4FF?style=for-the-badge&logo=langgraph&logoColor=white) ![CrewAI](https://img.shields.io/badge/CrewAI-64FFDA?style=for-the-badge&logo=crewai&logoColor=black)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+![AI Agents](https://img.shields.io/badge/AI%20Agents-00F5FF?style=for-the-badge&logo=openai&logoColor=black)
+![LangChain](https://img.shields.io/badge/LangChain-00FFA3?style=for-the-badge&logo=langchain&logoColor=black)
+![LangGraph](https://img.shields.io/badge/LangGraph-00D4FF?style=for-the-badge&logo=langgraph&logoColor=white)
+![CrewAI](https://img.shields.io/badge/CrewAI-64FFDA?style=for-the-badge&logo=crewai&logoColor=black)
 
 </div>
 
