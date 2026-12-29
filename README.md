@@ -89,21 +89,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A192F,50:00D4FF,100:0A192F&height=3" width="100%" alt="divider" />
 
-### 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sifathossen369&theme=radical" alt="Profile Details" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sifathossen369&theme=radical" alt="Most Commit Language" /> <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sifathossen369&theme=radical" alt="Repos Per Language" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=sifathossen369&hide_border=true&background=0D1117&ring=00F5FF&fire=FF6B35&currStreakLabel=00FFA3&sideLabels=E6EDF3&dates=8B949E&border=1F6FEB&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub Streak" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sifathossen369&theme=react-dark&bg_color=0D1117&color=00F5FF&line=00FFA3&point=BF5AF2&area_color=00F5FF&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="Activity Graph" width="100%" />
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A192F,50:00D4FF,100:0A192F&height=3" width="100%" alt="divider" />
-
 ### 🐍 Contribution Snake
 
 <div align="center"><img src="https://raw.githubusercontent.com/sifathossen369/sifathossen369/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" /></div>
