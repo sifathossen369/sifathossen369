@@ -1,3 +1,7 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Sifat%20Hossen&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Web%20Developer%20%7C%20AI%20Developer%20%7C%20Aspiring%20FDE&descAlignY=58&descSize=20" width="100%" alt="Banner" />
+
+<div align="center"><img src="https://komarev.com/ghpvc/?username=sifathossen369&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" /></div>
+
 <div align="center">
 
 # Hi 👋, I'm Sifat Hossen
@@ -18,6 +22,14 @@
 - 🎯 My goal is to become a **Forward Deployed Engineer (FDE)**
 - 📍 Based in **Dhaka, Bangladesh**
 - ⚡ Fun fact: I love turning data into intelligent solutions
+
+---
+
+### 🔨 What I'm Building
+
+- 🌐 Modern web applications with clean, responsive interfaces
+- 🤖 AI-powered tools using Machine Learning & Deep Learning
+- 🧠 AI agents that automate real-world workflows
 
 ---
 
@@ -52,7 +64,15 @@
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=sifathossen369&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=sifathossen369&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph" width="100%" />
+
 </div>
+
+---
+
+### 🐍 Contribution Snake
+
+<div align="center"><img src="https://raw.githubusercontent.com/sifathossen369/sifathossen369/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" /></div>
 
 ---
 
@@ -65,3 +85,5 @@
 **Thanks for visiting my profile! ⭐**
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" alt="Footer" />
