@@ -20,6 +20,7 @@
 - 🌱 I'm currently learning **Advanced ML, AI Agents & Forward Deployed Engineering**
 - 💡 I'm interested in **Data Science, Computer Vision & NLP**
 - 🎯 My goal is to become a **Forward Deployed Engineer (FDE)**
+- 👥 I'm the **Team Leader** of [**Team Zulfikar**](https://github.com/TeamZulfikar)
 - 📍 Based in **Dhaka, Bangladesh**
 - ⚡ Fun fact: I love turning data into intelligent solutions
 
@@ -30,6 +31,26 @@
 - 🌐 Modern web applications with clean, responsive interfaces
 - 🤖 AI-powered tools using Machine Learning & Deep Learning
 - 🧠 AI agents that automate real-world workflows
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A192F,50:00D4FF,100:0A192F&height=3" width="100%" alt="divider" />
+
+### 🤝 Featured Contributions
+
+👥 **Team Leader** at [**Team Zulfikar**](https://github.com/TeamZulfikar) — building AI & ML projects with my team.
+
+🏢 Organizations: [Team Zulfikar](https://github.com/TeamZulfikar) • [DPI Computing Society](https://github.com/DPI-Computing-Society) • [Veil-In-Sec](https://github.com/Veil-In-Sec)
+
+<div align="center">
+
+| Repository | Description | Language |
+|---|---|---|
+| 🔗 [TeamZulfikar/CivicAudit-AI-Backend](https://github.com/TeamZulfikar/CivicAudit-AI-Backend) | AI public-procurement audit backend | ![Python](https://img.shields.io/badge/Python-00D4FF?style=flat-square&logo=python&logoColor=white) |
+| 🔗 [TeamZulfikar/CivicAudit-AI-Frontend](https://github.com/TeamZulfikar/CivicAudit-AI-Frontend) | CivicAudit web frontend | ![JavaScript](https://img.shields.io/badge/JavaScript-00D4FF?style=flat-square&logo=javascript&logoColor=white) |
+| 🔗 [TeamZulfikar/Dengue-prediction-client](https://github.com/TeamZulfikar/Dengue-prediction-client) | Dengue prediction web client (64 districts) | ![JavaScript](https://img.shields.io/badge/JavaScript-00D4FF?style=flat-square&logo=javascript&logoColor=white) |
+| 🔗 [TeamZulfikar/Dengue-prediction-server](https://github.com/TeamZulfikar/Dengue-prediction-server) | Dengue prediction API server | ![Python](https://img.shields.io/badge/Python-00D4FF?style=flat-square&logo=python&logoColor=white) |
+| 🔗 [TeamZulfikar/-dengue-fever-predectaion](https://github.com/TeamZulfikar/-dengue-fever-predectaion) | Dengue fever prediction for Bangladesh districts | ![Python](https://img.shields.io/badge/Python-00D4FF?style=flat-square&logo=python&logoColor=white) |
+
+</div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A192F,50:00D4FF,100:0A192F&height=3" width="100%" alt="divider" />
 
