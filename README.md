@@ -48,7 +48,7 @@
 | 🔗 [TeamZulfikar/CivicAudit-AI-Frontend](https://github.com/TeamZulfikar/CivicAudit-AI-Frontend) | CivicAudit web frontend | ![JavaScript](https://img.shields.io/badge/JavaScript-00D4FF?style=flat-square&logo=javascript&logoColor=white) |
 | 🔗 [TeamZulfikar/Dengue-prediction-client](https://github.com/TeamZulfikar/Dengue-prediction-client) | Dengue prediction web client (64 districts) | ![JavaScript](https://img.shields.io/badge/JavaScript-00D4FF?style=flat-square&logo=javascript&logoColor=white) |
 | 🔗 [TeamZulfikar/Dengue-prediction-server](https://github.com/TeamZulfikar/Dengue-prediction-server) | Dengue prediction API server | ![Python](https://img.shields.io/badge/Python-00D4FF?style=flat-square&logo=python&logoColor=white) |
-| 🔗 [TeamZulfikar/-dengue-fever-predectaion](https://github.com/TeamZulfikar/-dengue-fever-predectaion) | Dengue fever prediction for Bangladesh districts | ![Python](https://img.shields.io/badge/Python-00D4FF?style=flat-square&logo=python&logoColor=white) |
+
 
 </div>
 
