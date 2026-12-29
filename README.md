@@ -8,7 +8,7 @@
 
 ### Web Developer & AI Developer from Bangladesh 🇧🇩
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00F5FF&center=true&vCenter=true&width=500&lines=Web+Developer;AI+Developer;Machine+Learning+Engineer;Building+AI+for+Real-World+Problems" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00F5FF&center=true&vCenter=true&width=500&lines=Web+Developer;AI+Agent+Developer;Machine+Learning+Engineer;Building+AI+for+Real-World+Problems" alt="Typing SVG" />
 
 </div>
 
@@ -18,7 +18,7 @@
 
 - 🔭 I'm currently working on **Machine Learning & Deep Learning projects**
 - 🌱 I'm currently learning **Advanced ML, AI Agents & Forward Deployed Engineering**
-- 💡 I'm interested in **Data Science, Computer Vision & NLP**
+- 💡 I'm interested in **Data Science, Computer Vision & NLP**- 🤖 I build **AI Agents & AI Applications** with **LangGraph, LangChain, Langflow, CrewAI & RAG**
 - 🎯 My goal is to become a **Forward Deployed Engineer (FDE)**
 - 👥 I'm the **Team Leader** of [**Team Zulfikar**](https://github.com/TeamZulfikar)
 - 📍 Based in **Dhaka, Bangladesh**
@@ -30,7 +30,7 @@
 
 - 🌐 Modern web applications with clean, responsive interfaces
 - 🤖 AI-powered tools using Machine Learning & Deep Learning
-- 🧠 AI agents that automate real-world workflows
+- 🧠 AI agents & AI applications using LangGraph, LangChain, CrewAI and RAG pipelines
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A192F,50:00D4FF,100:0A192F&height=3" width="100%" alt="divider" />
 
@@ -83,7 +83,7 @@
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white) ![AI Agents](https://img.shields.io/badge/AI%20Agents-00F5FF?style=for-the-badge&logo=openai&logoColor=black) ![LangChain](https://img.shields.io/badge/LangChain-00FFA3?style=for-the-badge&logo=langchain&logoColor=black) ![LangGraph](https://img.shields.io/badge/LangGraph-00D4FF?style=for-the-badge&logo=langgraph&logoColor=white) ![CrewAI](https://img.shields.io/badge/CrewAI-64FFDA?style=for-the-badge&logo=crewai&logoColor=black)
 
 </div>
 
