@@ -103,9 +103,9 @@
 
 ### 🤝 Connect with me
 
-<div align="center"><a href="https://www.linkedin.com/in/sifat-hossen-99465b398"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" alt="LinkedIn" /></a> <a href="https://github.com/sifathossen369"><img src="https://skillicons.dev/icons?i=github&theme=dark" alt="GitHub" /></a></div>
+<div align="center"><a href="https://www.linkedin.com/in/md-sifat-hossen-99465b398"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" alt="LinkedIn" /></a> <a href="https://github.com/sifathossen369"><img src="https://skillicons.dev/icons?i=github&theme=dark" alt="GitHub" /></a></div>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sifat-hossen-99465b398)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/md-sifat-hossen-99465b398)
 
 **Thanks for visiting my profile! ⭐**
 
