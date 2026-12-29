@@ -1,6 +1,6 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A192F,50:112240,100:00D4FF&height=220&section=header&text=Sifat%20Hossen&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Web%20Developer%20%7C%20AI%20Developer%20%7C%20Aspiring%20FDE&descAlignY=58&descSize=20" width="100%" alt="Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A192F,35:0B3C5D,70:00B4D8,100:00F5FF&height=220&section=header&text=Sifat%20Hossen&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Web%20Developer%20%7C%20AI%20Developer%20%7C%20Aspiring%20FDE&descAlignY=58&descSize=20" width="100%" alt="Banner" />
 
-<div align="center"><img src="https://komarev.com/ghpvc/?username=sifathossen369&label=Profile%20views&color=00D4FF&style=flat" alt="Profile views" /></div>
+<div align="center"><img src="https://komarev.com/ghpvc/?username=sifathossen369&label=Profile%20views&color=00F5FF&style=flat" alt="Profile views" /></div>
 
 <div align="center">
 
@@ -8,7 +8,7 @@
 
 ### Web Developer & AI Developer from Bangladesh 🇧🇩
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00D4FF&center=true&vCenter=true&width=500&lines=Web+Developer;AI+Developer;Machine+Learning+Engineer;Building+AI+for+Real-World+Problems" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00F5FF&center=true&vCenter=true&width=500&lines=Web+Developer;AI+Developer;Machine+Learning+Engineer;Building+AI+for+Real-World+Problems" alt="Typing SVG" />
 
 </div>
 
@@ -93,12 +93,12 @@
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sifathossen369&theme=tokyonight" alt="Profile Details" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sifathossen369&theme=tokyonight" alt="Most Commit Language" /> <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sifathossen369&theme=tokyonight" alt="Repos Per Language" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sifathossen369&theme=radical" alt="Profile Details" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sifathossen369&theme=radical" alt="Most Commit Language" /> <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sifathossen369&theme=radical" alt="Repos Per Language" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=sifathossen369&hide_border=true&background=0A192F&ring=00D4FF&fire=64FFDA&currStreakLabel=00D4FF&sideLabels=CCD6F6&dates=8892B0&border=112240" alt="GitHub Streak" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=sifathossen369&hide_border=true&background=0D1117&ring=00F5FF&fire=FF6B35&currStreakLabel=00FFA3&sideLabels=E6EDF3&dates=8B949E&border=1F6FEB&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub Streak" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sifathossen369&theme=react-dark&hide_border=true&area=true&bg_color=0A192F&color=00D4FF&line=64FFDA&point=FFFFFF&area_color=112240" alt="Activity Graph" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=sifathossen369&theme=react-dark&bg_color=0D1117&color=00F5FF&line=00FFA3&point=BF5AF2&area_color=00F5FF&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="Activity Graph" width="100%" />
 
 </div>
 
@@ -124,4 +124,4 @@
 
 <div align="center"><i>"First, solve the problem. Then, write the code."</i></div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:112240,100:0A192F&height=120&section=footer" width="100%" alt="Footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5FF,35:00B4D8,70:0B3C5D,100:0A192F&height=120&section=footer" width="100%" alt="Footer" />
