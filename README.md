@@ -12,7 +12,7 @@
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A192F,50:00D4FF,100:0A192F&height=3" width="100%" alt="divider" />
 
 ### 🚀 About Me
 
@@ -23,7 +23,7 @@
 - 📍 Based in **Dhaka, Bangladesh**
 - ⚡ Fun fact: I love turning data into intelligent solutions
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A192F,50:00D4FF,100:0A192F&height=3" width="100%" alt="divider" />
 
 ### 🔨 What I'm Building
 
@@ -31,9 +31,22 @@
 - 🤖 AI-powered tools using Machine Learning & Deep Learning
 - 🧠 AI agents that automate real-world workflows
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A192F,50:00D4FF,100:0A192F&height=3" width="100%" alt="divider" />
+
+### 📚 Currently Learning
+
+- Forward Deployed Engineering (FDE)
+  ![FDE](https://progress-bar.xyz/60/?title=FDE&color=00D4FF)
+- AI Agents
+  ![AI Agents](https://progress-bar.xyz/55/?title=AI%20Agents&color=64FFDA)
+- Machine Learning
+  ![ML](https://progress-bar.xyz/70/?title=ML&color=00D4FF)
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A192F,50:00D4FF,100:0A192F&height=3" width="100%" alt="divider" />
 
 ### 🛠️ Tech Stack
+
+<div align="center"><img src="https://skillicons.dev/icons?i=python,js,html,css,react,tensorflow,pytorch,sklearn,git,github,vscode&theme=dark" alt="Skills" /></div>
 
 <div align="center">
 
@@ -53,14 +66,14 @@
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A192F,50:00D4FF,100:0A192F&height=3" width="100%" alt="divider" />
 
 ### 📊 GitHub Stats
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=sifathossen369&show_icons=true&hide_border=true&bg_color=0A192F&title_color=00D4FF&icon_color=64FFDA&text_color=CCD6F6&border_color=112240" alt="GitHub Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sifathossen369&layout=compact&hide_border=true&bg_color=0A192F&title_color=00D4FF&icon_color=64FFDA&text_color=CCD6F6&border_color=112240" alt="Top Languages" />
+<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=sifathossen369&show_icons=true&hide_border=true&bg_color=0A192F&title_color=00D4FF&icon_color=64FFDA&text_color=CCD6F6&border_color=112240" alt="GitHub Stats" />
+<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=sifathossen369&layout=compact&hide_border=true&bg_color=0A192F&title_color=00D4FF&icon_color=64FFDA&text_color=CCD6F6&border_color=112240" alt="Top Languages" />
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=sifathossen369&hide_border=true&background=0A192F&ring=00D4FF&fire=64FFDA&currStreakLabel=00D4FF&sideLabels=CCD6F6&dates=8892B0&border=112240" alt="GitHub Streak" />
 
@@ -68,22 +81,26 @@
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A192F,50:00D4FF,100:0A192F&height=3" width="100%" alt="divider" />
 
 ### 🐍 Contribution Snake
 
 <div align="center"><img src="https://raw.githubusercontent.com/sifathossen369/sifathossen369/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" /></div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A192F,50:00D4FF,100:0A192F&height=3" width="100%" alt="divider" />
 
 <div align="center">
 
 ### 🤝 Connect with me
+
+<div align="center"><a href="https://www.linkedin.com/in/sifat-hossen-99465b398"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" alt="LinkedIn" /></a> <a href="https://github.com/sifathossen369"><img src="https://skillicons.dev/icons?i=github&theme=dark" alt="GitHub" /></a></div>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sifat-hossen-99465b398)
 
 **Thanks for visiting my profile! ⭐**
 
 </div>
+
+<div align="center"><i>"First, solve the problem. Then, write the code."</i></div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:112240,100:0A192F&height=120&section=footer" width="100%" alt="Footer" />
