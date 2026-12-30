@@ -24,6 +24,7 @@
 - 👥 I'm the **Team Leader** of [**Team Zulfikar**](https://github.com/TeamZulfikar)
 - 📍 Based in **Dhaka, Bangladesh**
 - ⚡ Fun fact: I love turning data into intelligent solutions
+- 🔍 Keywords: AI Agent Developer • Machine Learning Engineer • Web Developer • LangGraph • LangChain • RAG • Bangladesh
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A192F,50:00D4FF,100:0A192F&height=3" width="100%" alt="divider" />
 
